@@ -1,4 +1,4 @@
-## The Client Case
+## The Client Case | The Ocean Cleanup 🌊
 Ontwerp en maak een component en/of website voor een opdrachtgever op basis van een bestaande Headless CMS API.
 
 Het **doel** van deze opdracht is: aan de hand van een user story (een gedeelte van) een website ontwerpen en bouwen o.b.v. een headless CMS.
